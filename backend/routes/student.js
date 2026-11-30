@@ -8,7 +8,7 @@ router.get("/:id/payments", auth, studentController.getStudentPayments);
 router.put("/pay-fee/:id", auth, studentController.payStudentFee);
 router.get("/:id", auth, studentController.getStudent);
 router.put("/:id", auth, studentController.updateStudent);
-
+router.get("/crmallstudents", studentController.getStudents);
 
 
 module.exports = router;
